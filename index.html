@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BassLockNext — Next-Level Four-to-Eight Bar Bass Lock Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>BassLockNext</h1>
+    <p>Next-level bass lock desk. Live FluidR3 upright bass, drums & piano lock to your chords. Seamless DAW-grid export.</p>
+  </header>
+  <div id="status">Tap to start audio · seating chairs…</div>
+  <section class="controls">
+    <label>BPM <input type="number" id="bpm" min="60" max="180" value="92"></label>
+    <label>Key <select id="key">
+      <option>A minor</option><option>C major</option><option>D minor</option><option>E minor</option><option>F major</option><option>G major</option><option>Bb major</option>
+    </select></label>
+    <label>Bars <select id="bars"><option value="4">4</option><option value="8">8</option></select></label>
+    <label>Bass Recipe <select id="recipe">
+      <option value="lock">Lock (root/fifth)</option>
+      <option value="walk">Walk</option>
+      <option value="octave">Octave</option>
+    </select></label>
+  </section>
+  <section id="chords"></section>
+  <section id="grooves"></section>
+  <div class="transport">
+    <button id="play">Play</button>
+    <button id="stop">Stop</button>
+    <button id="exportWav">Export WAV (loop)</button>
+    <button id="exportWavTail">Export WAV (with tail)</button>
+    <button id="exportMid">Export MIDI</button>
+  </div>
+  <div id="bars-visual"></div>
+  <div class="mutes">
+    <label><input type="checkbox" id="muteBass"> Mute Bass</label>
+    <label><input type="checkbox" id="muteDrums"> Mute Drums</label>
+    <label><input type="checkbox" id="mutePiano"> Mute Piano</label>
+  </div>
+  <pre id="punch"></pre>
+  <button id="copy">Copy punch list</button>
+  <footer>Free. Pinned samples @d58301e4. Hardware MIDI supported (on-screen fallback). iOS silent switch mutes Web Audio.</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
